@@ -1,0 +1,8 @@
+1,Ana Lopez,9.50
+2,Luis Torres,7.00
+3,Maria Reyes,9.80
+4,Carlos Diaz,6.10
+1,Ana Lopez,9.50
+2,Luis Torres,7.00
+3,Maria Reyes,9.80
+4,Carlos Diaz,6.10
